@@ -1,4 +1,4 @@
-package ui;
+git switch noumanpackage ui;
 
 import model.*;
 import controller.*;
@@ -20,11 +20,11 @@ public class CustomerPanel extends JPanel {
     private final JList<String> cartList = new JList<String>(cartDisplay);
     private final JLabel totalLabel = UI.label("Cart total: Rs. 0", Theme.bold(), Theme.INK);
     private final List<OrderItem> cart = new ArrayList<OrderItem>();
-
+/**nouman**/
     public CustomerPanel(MainFrame frame) {
         setLayout(new BorderLayout());
         setBackground(Theme.BACKGROUND);
-
+/**nouman**/
         JButton categories = Theme.outlineButton("View Categories");
         JButton areas = Theme.outlineButton("View Delivery Areas");
         JButton myOrders = Theme.yellowButton("My Orders");
